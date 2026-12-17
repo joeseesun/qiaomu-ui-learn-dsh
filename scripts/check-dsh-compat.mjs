@@ -10,7 +10,7 @@ const read = name => JSON.parse(readFileSync(new URL('../' + name, import.meta.u
 const manifest = read('package.json');
 const lock = read('package-lock.json').packages[''];
 const versions = manifest.engines.dsh.split(' || ');
-assert.ok(versions.includes('0.3.0-rc.3'), 'Missing tested DSH version');
+assert.ok(versions.includes('0.3.0-rc.4'), 'Missing tested DSH version');
 assert.ok(versions.every(v => /^\d+\.\d+\.\d+(?:-rc\.\d+)?$/.test(v)), 'Use exact host versions');
 assert.equal(lock.version, manifest.version);
 assert.deepEqual(lock.engines, manifest.engines);
