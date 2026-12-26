@@ -1,6 +1,6 @@
 # 乔木 UI 学习 · DeepSeek Harness
 
-> v0.1.11 支持 DeepSeek Harness 0.3.0-rc.5。[验证范围与恢复](docs/DSH-0.3.0-RC5.md)。
+> v0.1.12 支持 DeepSeek Harness 0.4.0-rc.1。[验证范围与恢复](docs/DSH-0.4.0-RC1.md)。
 
 > v0.1.6：DeepSeek Harness **0.2.2-rc.3** 兼容更新。[本次验证范围](docs/DSH-0.2.2-RC3.md)。
 
